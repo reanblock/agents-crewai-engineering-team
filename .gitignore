@@ -1,0 +1,12 @@
+.env
+__pycache__/
+.DS_Store
+.venv
+.devcontainer
+
+# output
+output/
+
+# claude
+.claude
+logs
